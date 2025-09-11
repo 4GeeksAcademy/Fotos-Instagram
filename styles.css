@@ -16,7 +16,7 @@ h1{
     width: 80%;
     max-width: 800px;
     background-color: #fff;
-    padding: 0px;
+    padding-top: 10px;
     margin: 0px auto;
 }
 .instagram-feed img{
@@ -37,4 +37,8 @@ h1{
 .parrafo p:last-child{
     font-weight: solid;
     color:#757575;
+}
+.pa_abajo{
+    padding: 10px;
+    color: black;
 }
